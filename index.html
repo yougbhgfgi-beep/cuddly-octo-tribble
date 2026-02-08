@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد حب سعيد يا حبيبي ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- 1. Login Screen (Was Lock Screen) -->
+    <div id="loginApp" class="screen active">
+        <div class="login-content">
+            <h1 class="moody-title">Welcome Ahmad Hany ❤️</h1>
+            <div class="hearts-decoration">💕 ✨ 💖</div>
+            <p>أدخل تاريخنا المميز عشان تدخل 🔐</p>
+            <div class="input-group date-inputs">
+                <input type="number" id="dayInput" placeholder="يوم" min="1" max="31">
+                <input type="number" id="monthInput" placeholder="شهر" min="1" max="12">
+                <input type="number" id="yearInput" placeholder="سنة" min="2000" max="2030">
+            </div>
+            <button id="loginBtn">دخول</button>
+            <p id="loginError" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- 2. Envelope Screen -->
+    <div id="envelopeApp" class="screen">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="front"></div>
+            <div class="back"></div>
+            <div class="letter">
+                <div class="letter-content">
+                    <p>انتا اجمل حاجه في حياتي 🥹♥... (اضغط للدخول)</p>
+                </div>
+            </div>
+            <div class="lid one"></div>
+            <div class="lid two"></div>
+        </div>
+        <p class="hint">اضغط على الجواب عشان تفتحه 💌</p>
+    </div>
+
+    <!-- 3. First Message Overlay (Letter Content) -->
+    <div id="letterOverlay" class="screen overlay-screen">
+        <div class="paper-content">
+            <span class="close-btn" id="closeLetter">✖</span>
+            <div class="wax-seal"></div>
+            <div class="scroll-content">
+                <p>انتا اجمل حاجه في حياتي ي احمد ي حياتي انتا اجمل صدفه انا شوفتها في حياتي واجمل واحسن حد انا شوفته
+                    انتا مليت فراغ كبير اوي في حياتي ي احمد انا بحبك اوي اوي وانشاءالله حكايتنا تكمل على خير ونحارب
+                    الدنيا مع بعض واشوفك انجح واحسن شطور في الدنيا ي روح قلب روكا ربنا يخليك ليا ي حبيبي وتفضل روحي
+                    وحبيبي لاخر يوم في عمري🥹♥</p>
+                <div class="btn-container">
+                    <button id="enterWorldBtn" class="primary-btn">ادخل العالم بتاعنا 🌍❤️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Main App (Memories & Video) -->
+    <div id="mainApp" class="screen">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <button class="nav-btn active" data-target="memories">ذكرياتنا 📸</button>
+            <button class="nav-btn" data-target="reasonsSection">ليه بحبك؟ ❤️</button>
+            <a href="story.html" class="nav-btn">قصتنا ⏳</a>
+            <a href="games.html" class="nav-btn">ألعابنا 🎮</a>
+            <a href="index.html" class="nav-btn logout-btn" style="background: #333; color: white;">خروج 🔒</a>
+        </nav>
+
+        <div class="content-container">
+            <!-- Memories Section -->
+            <div id="memories" class="section active">
+                <div class="gallery-grid">
+                    <!-- Specific Photo with Envelope -->
+                    <div class="photo-card featured-card">
+                        <img src="WhatsApp Image 2026-02-08 at 5.31.36 PM.jpeg" alt="Our Photo" class="main-photo">
+                        <div class="envelope-container-small romantic-btn" id="specialEnvelope">
+                            <span class="envelope-icon">💌</span>
+                            <span class="envelope-text">رسالة ليك يا روحي</span>
+                        </div>
+                    </div>
+
+                    <div class="divider-decoration">
+                        <span>💕 ~ ♾️ ~ 💕</span>
+                        <div class="timeline-arrow">↓</div>
+                    </div>
+
+                    <!-- New Photo with Arrow Interaction -->
+                    <div class="photo-card featured-card">
+                        <img src="WhatsApp Image 2026-02-08 at 5.46.21 PM.jpeg" alt="Eid Photo" class="main-photo">
+                        <div class="arrow-container romantic-btn" id="arrowReveal">
+                            <span class="arrow-icon">🦋</span>
+                            <span class="arrow-text">ذكرياتنا الحلوة</span>
+                        </div>
+                    </div>
+
+                    <div class="divider-decoration">
+                        <span>✨ ~ 💍 ~ ✨</span>
+                        <div class="timeline-arrow">↓</div>
+                    </div>
+
+                    <!-- Wedding Photo with Heart Button -->
+                    <div class="photo-card featured-card">
+                        <img src="WhatsApp Image 2026-02-08 at 5.31.36 PM.jpeg" alt="Wedding Photo" class="main-photo">
+                        <div class="heart-btn-container romantic-btn" id="heartReveal">
+                            <span class="heart-icon-btn">💖</span>
+                            <span class="heart-text">وعد العمر كله</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    </div>
+
+    <!-- Reasons Section (Love Enhancement) -->
+    <div id="reasonsSection" class="section">
+        <div class="reasons-container">
+            <h2 class="reasons-title">ليه بحبك؟ ❤️</h2>
+            <div class="reasons-list">
+                <div class="reason-item">✨ عشان بتفهمني من غير ما اتكلم</div>
+                <div class="reason-item">✨ عشان وجودك بيخليني أحس بالأمان</div>
+                <div class="reason-item">✨ عشان ضحكتك هي أجمل حاجة في يومي</div>
+                <div class="reason-item">✨ عشان حنيتك اللي ملهاش حدود</div>
+                <div class="reason-item">✨ عشان انت مش بس حبيبي، انت كل دنيتي</div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp4" type="audio/mp4">
+    </audio>
+    <button id="musicToggle" class="music-float-btn">🎵</button>
+
+    <!-- Overlays Moved to Body Root (to avoid CSS Transform clipping) -->
+    <!-- Hidden Message Overlay for specific photo -->
+    <div id="specialMessageOverlay" class="special-overlay">
+        <div class="special-content">
+            <span class="close-special">✖</span>
+            <p class="handwritten-text">انتا اجمل حاجه في حياتي ي احمد ي حياتي 🥹♥</p>
+        </div>
+    </div>
+
+    <!-- Hidden Message Overlay for Eid photo -->
+    <div id="eidMessageOverlay" class="special-overlay">
+        <div class="special-content">
+            <span class="close-special" id="closeEid">✖</span>
+            <p class="handwritten-text">انتا اجمل صدفه انا شوفتها في حياتي 🥹♥</p>
+        </div>
+    </div>
+
+    <!-- Hidden Message Overlay for Wedding photo -->
+    <div id="weddingMessageOverlay" class="special-overlay">
+        <div class="special-content">
+            <span class="close-special" id="closeWedding">✖</span>
+            <p class="handwritten-text">ربنا يخليك ليا ي حبيبي وتفضل روحي وحبيبي لاخر يوم في عمري 🥹♥</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

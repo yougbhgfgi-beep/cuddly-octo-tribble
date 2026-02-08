@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حلم العمر 🥹♥</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="story-page-body">
+
+    <!-- Navigation -->
+    <nav class="navbar" style="position: absolute; top: 20px; z-index: 10;">
+        <a href="index.html?auth=true" class="nav-btn">ذكرياتنا 📸</a>
+        <button class="nav-btn active" style="background: #dc143c; color: white;">قصتنا ⏳</button>
+        <a href="games.html" class="nav-btn">ألعابنا 🎮</a>
+        <a href="index.html" class="nav-btn logout-btn" style="background: #333; color: white;">خروج 🔒</a>
+    </nav>
+
+    <div id="loveCounter" class="section active" style="display: flex;">
+        <div class="counter-container">
+            <h2>حلم العمر🥹♥</h2>
+            <div class="date-display">27 / 3 / 2025</div>
+            <div class="timer-grid">
+                <div class="time-box">
+                    <span id="years">0</span>
+                    <label>سنة</label>
+                </div>
+                <div class="time-box">
+                    <span id="months">0</span>
+                    <label>شهر</label>
+                </div>
+                <div class="time-box">
+                    <span id="days">0</span>
+                    <label>يوم</label>
+                </div>
+                <div class="time-box">
+                    <span id="hours">0</span>
+                    <label>ساعة</label>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">0</span>
+                    <label>دقيقة</label>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">0</span>
+                    <label>ثانية</label>
+                </div>
+            </div>
+            <p class="counter-footer">ومكملين العمر كله سوا إن شاء الله ❤️♾️</p>
+        </div>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp4" type="audio/mp4">
+    </audio>
+    <button id="musicToggle" class="music-float-btn">🎵</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
